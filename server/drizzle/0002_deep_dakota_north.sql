@@ -1,0 +1,1 @@
+ALTER TABLE "providers" ADD COLUMN "rating" integer DEFAULT 0;
