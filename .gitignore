@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# env files
+.env
+.env.local
+.env.development
+.env.production
+server/.env
+
+# build folders
+dist/
+build/
+.next/
+
+# logs
+*.log
+
+# OS
+.DS_Store
+
+# editors
+.vscode/
+.idea/
+.cursor/
